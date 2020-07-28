@@ -1,4 +1,12 @@
-## The Crowning Achievement of My TI Development
-"[DBZ - Sayin Saga Part One](https://github.com/kirbycope/ti-calc/tree/master/89p/dbzsayin1)" was included in the TiCalc.Org CD that shipped with the [TI Connectivity Kit](https://education.ti.com/en/products/accessories/connectivity-kit) in the early 2000s.
+Welcome to the ti-calc wiki!
 
-![Screenshot](https://raw.githubusercontent.com/kirbycope/ti-calc/master/ticalccd.jpg)
+## Program Editor on the TI-89
+1. Press `APPS`
+1. Press `7` (Program Editor)
+   * Press `1` to open the current file (previously opened in the editor)
+   * Press `2` to open an existing file
+     1. Select your _folder_
+     1. Select your _file_ 
+   * Press `3` to create a new file
+     1. Select your _file_ 
+1. When finished press `HOME`
