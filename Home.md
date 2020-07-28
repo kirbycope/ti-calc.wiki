@@ -8,5 +8,5 @@ Welcome to the ti-calc wiki!
      1. Select your _folder_
      1. Select your _file_ 
    * Press `3` to create a new file
-     1. Select your _file_ 
+     1. Name your _file_ 
 1. When finished press `HOME`
