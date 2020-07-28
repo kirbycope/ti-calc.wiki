@@ -10,3 +10,9 @@ Welcome to the ti-calc wiki!
    * Press `3` to create a new file
      1. Name your _file_ 
 1. When finished press `HOME`
+
+## Program Editor on Windows
+Use [TiEdit](http://pengels.bplaced.net/index.php/tiedit) to open, edit, and save .89p files.
+
+## Image Editor on Windows
+Use [89iView](https://www.ticalc.org/archives/files/fileinfo/72/7261.html) to open, edit, and save .89i files.
